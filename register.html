@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale" />
+    <title>Register</title>
+  </head>
+  <body>
+    <form action="/submit" method="post">
+      <fieldset>
+        <legend>ข้อมูลส่วนตัว</legend>
+
+        <label for="fname">ชื่อจริง :</label>
+        <input type="text" id="fname" name="firstname" required />
+
+        <label for="lname">นามสกุล :</label>
+        <input type="text" id="lname" name="lastname" required />
+        <br />
+        <label for="email">อีเมล :</label>
+        <input type="text" id="email" name="email" required />
+        <label for="birthdate">ชื่อจริง:</label>
+        <input type="date" id="birthdate" name="birthdate" required />
+
+        <fieldset>
+          <legend>เพศ</legend>
+          <label for="male">ชาย :</label>
+          <input type="radio" id="gender" name="gender" />
+          <label for="female">หญิง :</label>
+          <input type="radio" id="gender" name="gender" />
+          <label for="other">อื่นๆ :</label>
+          <input type="radio" id="gender" name="gender" />
+        </fieldset>
+
+        <label for="Country">ประเทศ :</label>
+        <select id="Country" name="Country">
+          <option value="Country">--เลือกประเทศ--</option>
+          <option value="TH">ไทย</option>
+          <option value="US">อังกฤษ</option>
+        </select>
+        <legend for="MoreInfo">ข้อมูลเพิ่มเติม :</legend>
+        <textarea id="Message" name="Message" rows="5" cols="40"></textarea>
+        <br />
+        <label for="Accepted">ฉันยอมรับเงื่อนไขการใช้บริการ :</label>
+        <input type="checkbox" id="Accepted" name="Accepted" />
+      </fieldset>
+
+      <button type="submit">ส่งข้อมูล</button>
+      <button type="reset">ยกเลิก</button>
+    </form>
+  </body>
+</html>
